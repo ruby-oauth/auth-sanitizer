@@ -6,7 +6,7 @@
 # kettle-jem will then preserve content between those markers across template runs.
 # kettle-jem:unfreeze
 
-# auth-sanitizer Rakefile v7.1.45 - 2026-12-03
+# auth-sanitizer Rakefile v8.0.0 - 2026-12-05
 # Ruby 2.3 (Safe Navigation) or higher required
 #
 # See LICENSE.md for license information.
