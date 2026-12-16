@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.2.6] - 2026-12-16
+
+- TAG: [v0.2.6][0.2.6t]
+- COVERAGE: 100.00% -- 184/184 lines in 8 files
+- BRANCH COVERAGE: 100.00% -- 40/40 branches in 8 files
+- 98.21% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -68,8 +87,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-20261215-001 - Default CI platforms to Linux for projects without a platform selection; macOS and Windows can be enabled in kettle-jem configuration.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
@@ -107,8 +124,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [0.2.5] - 2026-10-25
 
@@ -399,7 +414,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/ruby-oauth/auth-sanitizer/compare/v0.2.5...HEAD
+[Unreleased]: https://github.com/ruby-oauth/auth-sanitizer/compare/v0.2.6...HEAD
+[0.2.6]: https://github.com/ruby-oauth/auth-sanitizer/compare/v0.2.5...v0.2.6
+[0.2.6t]: https://github.com/ruby-oauth/auth-sanitizer/releases/tag/v0.2.6
 [0.2.5]: https://github.com/ruby-oauth/auth-sanitizer/compare/v0.2.4...v0.2.5
 [0.2.5t]: https://github.com/ruby-oauth/auth-sanitizer/releases/tag/v0.2.5
 [0.2.4]: https://github.com/ruby-oauth/auth-sanitizer/compare/v0.2.3...v0.2.4
