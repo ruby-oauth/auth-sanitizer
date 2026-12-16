@@ -11,15 +11,15 @@ PATH
   remote: .
   specs:
     auth-sanitizer (0.2.6)
-      version_gem (~> 1.1, >= 1.1.17)
+      version_gem (~> 1.1, >= 1.1.18)
 
 GEM
   remote: https://gem.coop/
   specs:
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
-    anonymous_loader (0.1.5)
-      version_gem (~> 1.1, >= 1.1.17)
+    anonymous_loader (0.1.6)
+      version_gem (~> 1.1, >= 1.1.18)
     ansi (1.6.1)
       logger
     appraisal2 (3.2.9)
@@ -637,7 +637,7 @@ PLATFORMS
 
 DEPENDENCIES
   addressable (>= 2.10.0, < 3)
-  anonymous_loader (~> 0.1, >= 0.1.5)
+  anonymous_loader (~> 0.1, >= 0.1.6)
   appraisal2 (~> 3.2, >= 3.2.9)
   appraisal2-rubocop (~> 1.0, >= 1.0.8)
   auth-sanitizer!
@@ -690,7 +690,7 @@ DEPENDENCIES
 
 CHECKSUMS
   addressable (2.10.0) sha256=5e13b9c001adf01dd65ad6e0d2a91d2bc07885c0ff2b83f48cbcd95e08d9de62
-  anonymous_loader (0.1.5) sha256=c96a4a1b5f49f320037fae63e931ac15b3823686e4f0ee6f24f75a0ade4227cb
+  anonymous_loader (0.1.6) sha256=488e71cc493bdd0e931379c2ec3e1d0d7e5bf0f7901a8f58504cef29136aabad
   ansi (1.6.1) sha256=0465a830a375a15f513096d7bbc1ff9fd49e5db94b6c598e5c25e63d1f3e55a9
   appraisal2 (3.2.9) sha256=0d4605c24cd9e5a85a44dcc8d8a156285578a8347cca42fe1132743be48e573b
   appraisal2-rubocop (1.0.8) sha256=17fe50a2469b5be11014c6fd773b8da163fc97ac7a72fa642c6c2da0a0500825
