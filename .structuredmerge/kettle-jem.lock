@@ -8,7 +8,9 @@ template_state:
     last_entry_date: '2026-12-17'
   maintenance_changelog:
     kettle-jem/template:
+    - Appraisal.root.gemfile
     - Gemfile
+    - Rakefile
     - auth-sanitizer.gemspec
     - gemfiles/modular/coverage_local.gemfile
     - gemfiles/modular/debug.gemfile
