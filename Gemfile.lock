@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    auth-sanitizer (0.2.6)
+    auth-sanitizer (0.2.7)
       version_gem (~> 1.1, >= 1.1.18)
 
 GEM
@@ -585,7 +585,7 @@ GEM
       runtime_groups (~> 0.1, >= 0.1.6)
       version_gem (~> 1.1, >= 1.1.17)
     unicode-display_width (2.6.0)
-    version_gem (1.1.18)
+    version_gem (1.1.19)
     webrick (1.9.2)
     yaml-converter (0.2.10)
       hexapdf (>= 1.8, < 2)
@@ -701,7 +701,7 @@ CHECKSUMS
   ast-crispr-toml (8.0.5) sha256=a631da1457f9c9aa780f1aa87192134b203f417fa6cd3eaa705aafa3f34636a1
   ast-merge (8.0.5) sha256=3da96b6b3e1321e7733a7fe56048b9d2bbb204389dedc8b34872d8386775df47
   ast-template (8.0.5) sha256=023af2e14c36c330f77497ba8db8061bf53a370184650a4de507614bfe7e8bc0
-  auth-sanitizer (0.2.6)
+  auth-sanitizer (0.2.7)
   backports (3.25.3) sha256=94298d32dc3c40ca15633b54e282780b49e2db0c045f602ea1907e4f63a17235
   bash-merge (8.0.5) sha256=2edbf03f29ce17d65b8946990af3d044ee19eef7c9fa694b35ac36492cc8f848
   benchmark (0.5.0) sha256=465df122341aedcb81a2a24b4d3bd19b6c67c1530713fd533f3ff034e419236c
@@ -880,7 +880,7 @@ CHECKSUMS
   tty-screen (0.8.2) sha256=c090652115beae764336c28802d633f204fb84da93c6a968aa5d8e319e819b50
   turbo_tests2 (4.0.4) sha256=df5d1178afc467f2b5b91e64ba371fbb9b8bc51afb611bb0f168a27beb89768a
   unicode-display_width (2.6.0) sha256=12279874bba6d5e4d2728cef814b19197dbb10d7a7837a869bab65da943b7f5a
-  version_gem (1.1.18) sha256=d4ae3e6ce2a172c92c3a3c9bc3a38930569b73b51aee762a91c83f9fe7a793b5
+  version_gem (1.1.19) sha256=96fa369547914e69a9174c7dd0eaf5789ef36f8eb74d8df4a002315feeb34cb0
   webrick (1.9.2) sha256=beb4a15fc474defed24a3bda4ffd88a490d517c9e4e6118c3edce59e45864131
   yaml-converter (0.2.10) sha256=4a63ff3b9be2b3552fc22d262e0401650e266493076823adb79d391f713781b0
   yaml-merge (8.0.5) sha256=4e49cb636dbb690912ac3d24b7eeeca9b431701a7fe942e6e03ad1b96c8100f3
